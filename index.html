@@ -4,180 +4,247 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andika · IT manager and product lead who starts from the business problem</title>
-<meta name="description" content="IT manager and product lead in Jakarta. ERP, SAP S/4HANA, fintech. Builds and runs production apps with Claude Code: 167 sessions, up to 15 in parallel. Portfolio, live demos and case studies.">
+<meta name="description" content="IT manager and product lead in Jakarta. Freight ERP, payroll, media production: I start from the business problem, then build with a team of AI agents. Case studies, outcomes and live demos.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Andika · IT manager and product lead who starts from the business problem">
-<meta property="og:description" content="ERP, SAP S/4HANA and fintech since 2014. Now building production apps with a team of Claude Code agents. Live demos and case studies.">
+<meta property="og:description" content="Freight ERP, payroll and media production systems, built from the business problem up. Case studies, outcomes and live demos.">
 <meta property="og:image" content="https://chunandika90.github.io/og.png">
 <meta property="og:url" content="https://chunandika90.github.io/">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,800;1,400&family=DotGothic16&display=swap" rel="stylesheet">
 <style>
+:root{
+  --paper:#fdfdfb;
+  --ink:#27358f;
+  --ink-soft:#5d68aa;
+  --pink:#f3d3da;
+  --yellow:#f5e7a1;
+  --stamp:#c23b32;
+  --rule:#c9cde6;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#0d0f14;--card:#151925;--line:#2a3142;--text:#e9ecf2;--muted:#9aa3b2;--soft:#cdd3de;--accent:#ff7a3d;--accent2:#ff9d6b}
-html{background:var(--bg);color:var(--text);font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;line-height:1.5}
-a{color:var(--accent2);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:1080px;margin:0 auto;padding:56px 24px 48px}
-.kicker{color:var(--accent);font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
-h1{font-size:44px;line-height:1.1;letter-spacing:-.02em;margin-top:10px}
-h1 span{color:var(--accent)}
-.lead{font-size:19px;color:var(--soft);margin-top:16px;max-width:760px}
-.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 16px;font-size:15px;color:var(--text)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#1a0d05;font-weight:700}
-.note{font-size:13px;color:var(--muted);margin-top:10px}
-.probs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}.probs div{border-left:3px solid var(--accent);padding:4px 0 4px 14px}.probs b{display:block;font-size:16px}.probs span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
-.stat{border-top:2px solid var(--line);padding-top:10px}
-.stat b{display:block;font-size:30px;letter-spacing:-.02em}
-.stat span{font-size:14px;color:var(--muted)}
-h2{font-size:24px;margin:56px 0 6px;letter-spacing:-.01em}
-.sub{color:var(--muted);font-size:15px;margin-bottom:18px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;display:block;border-bottom:1px solid var(--line);background:#0b0d12}
-.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card h3{font-size:18px}
-.card p{font-size:15px;color:var(--soft)}
-.tags{font-size:13px;color:var(--muted)}
-.card .acts{display:flex;gap:14px;margin-top:auto;padding-top:6px;font-size:14px;font-weight:600}
-.card.feature{grid-column:1/-1;flex-direction:row}
-.card.feature img{width:52%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}
-.list{display:grid;gap:10px}
-.row{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:200px 1fr;gap:16px}
-.row b{font-size:15px}
-.row p{font-size:15px;color:var(--soft)}
-.row .tags{margin-top:4px}
-.tl{display:grid;gap:12px}
-.tl div{display:grid;grid-template-columns:120px 1fr;gap:16px;font-size:15px}
-.tl span{color:var(--accent2);font-weight:600}
-.tl p{color:var(--soft)}
-.tools{color:var(--soft);font-size:15px}
-footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media (max-width:760px){
-  h1{font-size:32px}.lead{font-size:17px}
-  .stats{grid-template-columns:repeat(2,1fr)}.probs{grid-template-columns:1fr}
-  .grid{grid-template-columns:1fr}
-  .card.feature{flex-direction:column}.card.feature img{width:100%;aspect-ratio:16/9;border-right:0;border-bottom:1px solid var(--line)}
-  .row,.tl div{grid-template-columns:1fr;gap:4px}
+html{background:var(--paper);color:var(--ink);font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;font-size:17px;line-height:1.55}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--stamp);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 28px 64px}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.top b{font-size:20px}
+.top nav{display:flex;gap:20px;font-size:16px;flex-wrap:wrap}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding:56px 0 64px}
+h1{font-size:54px;line-height:1.06;font-weight:800;letter-spacing:-.015em;max-width:12ch}
+.intro{margin-top:22px;font-size:18px;max-width:34em}
+.intro + .intro{margin-top:12px;color:var(--ink-soft)}
+.cta{display:inline-block;margin-top:26px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;padding:11px 18px;border-radius:4px}
+.cta:hover{background:#1c2770}
+.note{position:relative;margin:0 18px 18px 0}
+.note::before,.note::after{content:"";position:absolute;inset:0;border-radius:3px}
+.note::before{background:var(--yellow);transform:translate(18px,18px)}
+.note::after{background:var(--pink);transform:translate(9px,9px)}
+.form{position:relative;z-index:1;background:#fff;border:1.5px solid var(--ink);border-radius:3px;padding:22px 24px 20px}
+.form header{display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:end;border-bottom:1.5px solid var(--ink);padding-bottom:12px}
+.form h2{font-size:24px;font-weight:800}
+.form h2 small{display:block;font-size:13px;font-weight:400;color:var(--ink-soft)}
+.form .no{font-size:14px;text-align:right;color:var(--ink-soft)}
+.dm{font-family:"DotGothic16",ui-monospace,monospace;color:#2b2f3a;letter-spacing:.02em}
+.form .no .dm{font-size:17px;display:block}
+.to{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:14px;padding:10px 0 12px;border-bottom:1px solid var(--rule);color:var(--ink-soft)}
+.to .dm{font-size:16px}
+table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+th:first-child{width:46%}
+th{font-weight:600;text-align:left;padding:8px 8px 6px;border-bottom:1px solid var(--ink)}
+th:first-child,td:first-child{padding-left:0}
+td{vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--rule)}
+td.dm{font-size:16px;line-height:1.35}
+td .was{display:block;color:#6a6f7d;text-decoration:line-through;text-decoration-color:#9aa0b0}
+.form footer{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:14px;min-height:54px;font-size:13px;color:var(--ink-soft)}
+.sign{border-top:1px solid var(--ink-soft);padding-top:4px;min-width:150px;text-align:center}
+.stamp{position:absolute;z-index:2;right:34px;bottom:2px;transform:rotate(-11deg);border:3px solid var(--stamp);color:var(--stamp);border-radius:8px;padding:6px 14px 5px;text-align:center;font-weight:800;line-height:1.1;opacity:.86;mix-blend-mode:multiply;animation:stamp .5s cubic-bezier(.2,.9,.3,1.2) .35s both}
+.stamp b{display:block;font-size:22px;letter-spacing:.12em}
+.stamp span{display:block;font-size:12px;font-weight:600;letter-spacing:.04em}
+@keyframes stamp{from{opacity:0;transform:rotate(-11deg) scale(1.6)}to{opacity:.86;transform:rotate(-11deg) scale(1)}}
+@media (prefers-reduced-motion:reduce){.stamp{animation:none}}
+section{padding:36px 0 8px;border-top:2px solid var(--ink)}
+section > h2{font-size:28px;font-weight:800;letter-spacing:-.01em}
+section > p.sub{color:var(--ink-soft);margin-top:4px;max-width:46em}
+.main-case{display:grid;grid-template-columns:1.15fr 1fr;gap:36px;margin:24px 0 32px;align-items:start}
+.main-case img{width:100%;border:1.5px solid var(--ink);border-radius:3px;display:block;background:#fff}
+.main-case h3{font-size:30px;line-height:1.15;font-weight:800}
+.main-case p{margin-top:12px}
+.main-case ul{margin-top:14px;padding-left:1.1em}
+.main-case li{margin:6px 0}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-weight:600}
+.ledger{margin:18px 0 28px}
+.row{display:grid;grid-template-columns:200px 1fr 170px;gap:24px;padding:18px 0;border-bottom:1px solid var(--rule);align-items:start}
+.row:first-child{border-top:1px solid var(--rule)}
+.row img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;border:1px solid var(--rule);border-radius:2px;display:block;background:#fff}
+.row h3{font-size:20px;font-weight:800;line-height:1.25}
+.row p{margin-top:4px;font-size:16px}
+.row .stack{margin-top:6px;font-size:14px;color:var(--ink-soft)}
+.row .go{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.row.small{grid-template-columns:1fr 170px}
+.private{columns:2;column-gap:40px;margin:18px 0 28px;padding-left:1.1em}
+.private li{break-inside:avoid;margin:0 0 12px;font-size:16px}
+.private li span{display:block;font-size:14px;color:var(--ink-soft)}
+.career{margin:18px 0 28px}
+.career div{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.career span{font-weight:800}
+.tools{margin:14px 0 28px;max-width:52em}
+.bottom{margin-top:40px;padding-top:14px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:15px}
+.bottom a + a{margin-left:14px}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:36px;padding:36px 0 44px}
+  h1{font-size:40px}
+  .main-case{grid-template-columns:1fr}
+  .row{grid-template-columns:120px 1fr}
+  .row .go{grid-column:2;flex-direction:row;gap:18px}
+  .row.small{grid-template-columns:1fr}
+  .row.small .go{grid-column:1}
+  .private{columns:1}
+}
+@media (max-width:520px){
+  .wrap{padding:20px 18px 48px}
+  h1{font-size:34px}
+  .form{padding:18px 16px 16px}
+  table{font-size:13px}
+  td.dm{font-size:14px}
+  .stamp{right:16px;bottom:0}
+  .row{grid-template-columns:1fr}
+  .row .go{grid-column:1}
+  .career div{grid-template-columns:1fr;gap:2px}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="kicker">Portfolio · Jakarta · open to relocation</div>
-  <h1>Andika<br><span>IT manager and product lead who starts from the business problem</span></h1>
-  <p class="lead">I have shipped business systems since 2014: POS and ERP for a multi-brand retail group, a 6-module SAP S/4HANA rollout, and IT and product for a digital gold platform with 500K+ downloads. I start from the business problem: sit with the people who do the work, find what is worth fixing, then build it. Since mid-2026 I build with Claude Code: I write the requirements, split the work across agents, review every change and own the release.</p>
-  <div class="links">
-    <a class="btn primary" href="https://chunandika90.github.io/freight-erp-hris-case-study/">See the main case study</a>
-    <a class="btn" href="https://github.com/chunandika90">GitHub</a>
-    <a class="btn" href="https://www.linkedin.com/in/andika-andika-b3a785116">LinkedIn</a>
+  <div class="top">
+    <b>Andika</b>
+    <nav><a href="https://github.com/chunandika90">GitHub</a><a href="https://www.linkedin.com/in/andika-andika-b3a785116">LinkedIn</a><span>Jakarta, open to relocation</span></nav>
   </div>
-  <div class="probs">
-    <div><b>Cargo company run on shared spreadsheets</b><span>One ERP from China warehouse to invoice; an invoice now takes under 5 minutes, was 5–10</span></div>
-    <div><b>Payroll on a paid service, IDR 15–18M a year</b><span>Own HRIS built for about IDR 5M; payroll calculated in one click and checked in a day</span></div>
-    <div><b>Short videos edited by hand for hours</b><span>15–30 minutes per video, 50–100 videos a week, cost shown before every render</span></div>
-  </div>
-  <p class="note">Outcome figures are my own estimates from daily use, December 2026; each case study says how they would be measured.</p>
 
-  <h2>Start here</h2>
-  <p class="sub">Each item has a live demo you can click. Sample data only; the real systems are private.</p>
-  <div class="grid">
-    <div class="card feature">
-      <img src="https://chunandika90.github.io/freight-erp-hris-case-study/erp/screenshots/dash.jpg" alt="Cargo ERP dashboard with divisions" loading="lazy">
-      <div class="body">
+  <div class="hero">
+    <div>
+      <h1>I start from the business problem.</h1>
+      <p class="intro">IT manager and product lead since 2014: POS and ERP for a multi-brand retail group, a 6-module SAP S/4HANA rollout, and IT and product for a digital gold app with 500K+ downloads.</p>
+      <p class="intro">I sit with the people who do the work, find what is worth fixing, then build it. Since mid-2026 I build with Claude Code: I write the requirements, review every change and own the release.</p>
+      <a class="cta" href="https://chunandika90.github.io/freight-erp-hris-case-study/">Read the freight case study</a>
+    </div>
+
+    <div class="note" role="figure" aria-label="Delivery note listing three business problems and their outcomes">
+      <div class="form">
+        <header>
+          <h2>Surat jalan<small>Delivery note: problems solved</small></h2>
+          <div class="no">No.<span class="dm">AND/2026/12/03</span></div>
+        </header>
+        <div class="to"><span>Kepada</span><span class="dm">Hiring manager</span><span>Dari</span><span class="dm">Andika, Jakarta</span></div>
+        <table>
+          <thead><tr><th>Business problem</th><th>Before, then after</th></tr></thead>
+          <tbody>
+            <tr><td>Cargo company run on shared spreadsheets</td><td class="dm"><span class="was">5–10 min per invoice</span>under 5 min</td></tr>
+            <tr><td>Payroll on a paid hosted service</td><td class="dm"><span class="was">IDR 15–18M a year</span>own HRIS, ~IDR 5M once</td></tr>
+            <tr><td>Short videos edited by hand</td><td class="dm"><span class="was">hours per video</span>15–30 min, 50–100/week</td></tr>
+          </tbody>
+        </table>
+        <footer><span>My own estimates from daily use, December 2026.</span><span class="sign">Received by</span></footer>
+      </div>
+      <div class="stamp" aria-hidden="true"><b>DITERIMA</b><span>3 DES 2026</span></div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Main case study</h2>
+    <div class="main-case">
+      <a href="https://chunandika90.github.io/freight-erp-hris-case-study/"><img src="https://chunandika90.github.io/freight-erp-hris-case-study/erp/screenshots/dash.jpg" alt="Cargo ERP dashboard grouped by division" loading="lazy"></a>
+      <div>
         <h3>Freight forwarding ERP and HRIS</h3>
-        <p>The company ran on Google Sheets that every team edited by hand. I joined the ERP a week after it started and became its lead developer: with one other developer we mapped the business from China warehouse to last mile (marking codes, consolidation, pricing by CBM and weight) and built one ERP with invoices, WhatsApp updates and a customer portal. I built the second system alone; it replaced their paid payroll service.</p>
-        <div class="tags">Business analysis · PHP · MariaDB · WhatsApp and Claude API</div>
-        <div class="acts"><a href="https://chunandika90.github.io/freight-erp-hris-case-study/">Overview</a><a href="https://github.com/chunandika90/freight-erp-hris-case-study">Case study</a></div>
+        <p>A sea and air cargo company moving goods from China to Indonesia ran on Google Sheets that every team edited by hand. I joined the ERP a week after it started and became its lead developer; I built the payroll system alone.</p>
+        <ul>
+          <li>Found a delivery fee recorded on 4 of 15 delivery notes and never billed.</li>
+          <li>Found WhatsApp billing messages failing for two weeks unnoticed: 89 by 30 September.</li>
+          <li>Kept full-container work on hold with four open questions instead of guessing.</li>
+        </ul>
+        <div class="links"><a href="https://chunandika90.github.io/freight-erp-hris-case-study/">Overview</a><a href="https://github.com/chunandika90/freight-erp-hris-case-study/blob/main/PROBLEM-DISCOVERY.md">How the problems were found</a><a href="https://github.com/chunandika90/freight-erp-hris-case-study">Case study</a></div>
       </div>
     </div>
-    <div class="card">
-      <img src="mcp-server-demo.png" alt="MCP server summary" loading="lazy">
-      <div class="body">
-        <h3>MCP server you can run</h3>
-        <p>A small Model Context Protocol server with nine tools over a sample shop database, API keys with scopes, a daily cost quota, rate limits and an audit log. Stdio and Streamable HTTP, 43 tests, Dockerfile and a VPS install script.</p>
-        <div class="tags">TypeScript · MCP SDK · SQLite · Docker · Caddy + systemd</div>
-        <div class="acts"><a href="https://github.com/chunandika90/mcp-server-demo">Repository</a></div>
-      </div>
-    </div>
-    <div class="card">
-      <img src="https://chunandika90.github.io/web-apps-internal-tools/media-production-app/screenshots/01-studio-home.png" alt="Media production app studio screen" loading="lazy">
-      <div class="body">
-        <h3>Web apps and internal tools</h3>
-        <p>Four apps rebuilt as static demos: an AI media production app, a team knowledge hub, an agent dashboard, and an agency website with its CMS.</p>
-        <div class="tags">JavaScript · product design · internal tools</div>
-        <div class="acts"><a href="https://chunandika90.github.io/web-apps-internal-tools/">Live demos</a><a href="https://github.com/chunandika90/web-apps-internal-tools">Repository</a></div>
-      </div>
-    </div>
-    <div class="card">
-      <img src="https://chunandika90.github.io/ai-video-production-pipeline/02-auto-edit-engine/screenshots/broll.png" alt="Edit plan playground with B-roll timeline" loading="lazy">
-      <div class="body">
-        <h3>AI video production pipeline</h3>
-        <p>AI first frame and animation, then server-side ffmpeg edits (B-roll, zoom, captions, sound effects) for $0 extra per video; only the AI render is paid. Includes an edit-plan playground.</p>
-        <div class="tags">Generative video · ffmpeg · automation</div>
-        <div class="acts"><a href="https://chunandika90.github.io/ai-video-production-pipeline/">Live demo</a><a href="https://github.com/chunandika90/ai-video-production-pipeline">Repository</a></div>
-      </div>
-    </div>
-    <div class="card">
-      <img src="https://chunandika90.github.io/design-system-and-graphics/01-ui-redesign-design-system/tokens-sheet.png" alt="Design token sheet" loading="lazy">
-      <div class="body">
-        <h3>Design system and graphics</h3>
-        <p>A UI redesign with its design system and clickable prototype, and the reusable template behind my social media carousels.</p>
-        <div class="tags">Design system · UI · HTML and CSS</div>
-        <div class="acts"><a href="https://chunandika90.github.io/design-system-and-graphics/">Live site</a><a href="https://github.com/chunandika90/design-system-and-graphics">Repository</a></div>
-      </div>
-    </div>
-    <div class="card">
-      <img src="https://chunandika90.github.io/presentation-decks/01-ai-agent-team/slides/slide-01.png" alt="Title slide: running a software team of 22 AI agents" loading="lazy">
-      <div class="body">
-        <h3>Presentation decks</h3>
-        <p>Three decks on building software with a team of AI agents: roles, rules, release flow, trade-offs and cost. Present in the browser or download the PDF.</p>
-        <div class="tags">Storytelling · stakeholder communication</div>
-        <div class="acts"><a href="https://chunandika90.github.io/presentation-decks/">Open decks</a><a href="https://github.com/chunandika90/presentation-decks">Repository</a></div>
-      </div>
-    </div>
-    <div class="card">
-      <img src="https://chunandika90.github.io/agentic-engineering-playbook/demo/screenshots/03-sessions-21nov.jpg" alt="Timeline of parallel Claude Code sessions on one day" loading="lazy">
-      <div class="body">
-        <h3>How I run AI agents</h3>
-        <p>How one person runs parallel Claude Code sessions and 22 role agents without losing context: a lead session, side sessions with written briefs, four work lanes, one request board, a decision log, and the script that counts it all from real transcripts: 167 sessions in 18 days on a $200/month plan.</p>
-        <div class="tags">Claude Code · MCP · multi-agent workflow · release management</div>
-        <div class="acts"><a href="https://chunandika90.github.io/agentic-engineering-playbook/">Live demo</a><a href="https://github.com/chunandika90/agentic-engineering-playbook">Repository</a></div>
-      </div>
-    </div>
-  </div>
+  </section>
 
-  <h2>Client and product work</h2>
-  <p class="sub">Public repositories with real code. Each README has an "At a glance" section: what it is, stack, my role and how it was built.</p>
-  <div class="list">
-    <div class="row"><b><a href="https://github.com/chunandika90/mirjov">Furniture maker ERP</a></b><div><p>Quotations to delivery orders, multi-warehouse FIFO inventory, manufacturing module, deployed by GitHub Actions.</p><div class="tags">PHP 8 · MySQL · FPDF · GitHub Actions</div></div></div>
-    <div class="row"><b><a href="https://github.com/chunandika90/erp_penawaran_lakuemas">Gold trading back office</a></b><div><p>Vendor quotations, purchase orders, one row per physical gold item with its cost, and sales.</p><div class="tags">PHP 8 · MySQL · Chart.js</div></div></div>
-    <div class="row"><b><a href="https://github.com/chunandika90/studiodinding-id">Architecture studio website + CMS</a></b><div><p>Portfolio site and custom CMS, live at studiodinding.id.</p><div class="tags">PHP 8 · MySQL · React 18</div></div></div>
-    <div class="row"><b><a href="https://github.com/chunandika90/klontong_admin">Grocery product admin</a></b><div><p>Full-stack technical test delivered in one evening: auth, product CRUD, archive and restore, Docker, CI.</p><div class="tags">Nuxt 3 · NestJS · PostgreSQL · Docker</div></div></div>
-  </div>
+  <section>
+    <h2>More work with live demos</h2>
+    <p class="sub">Rebuilt as static demos with sample data; the real systems are private.</p>
+    <div class="ledger">
+      <div class="row">
+        <img src="https://chunandika90.github.io/web-apps-internal-tools/media-production-app/screenshots/01-studio-home.png" alt="Media production app, studio screen" loading="lazy">
+        <div><h3>Media production app and three internal tools</h3><p>Short videos per character from a content plan, with the render price shown before Generate. Plus a team knowledge hub, an agent dashboard and an agency site with its CMS.</p><div class="stack">JavaScript, product design, internal tools</div></div>
+        <div class="go"><a href="https://chunandika90.github.io/web-apps-internal-tools/">Open the demos</a><a href="https://github.com/chunandika90/web-apps-internal-tools">Repository</a></div>
+      </div>
+      <div class="row">
+        <img src="mcp-server-demo.png" alt="Summary of the MCP server demo" loading="lazy">
+        <div><h3>An MCP server you can run</h3><p>Nine tools over a sample shop database, API keys with scopes, a daily cost quota, rate limits and an audit log. Stdio and HTTP, 43 tests, Dockerfile and a VPS install script.</p><div class="stack">TypeScript, MCP SDK, SQLite, Docker</div></div>
+        <div class="go"><a href="https://github.com/chunandika90/mcp-server-demo">Repository</a></div>
+      </div>
+      <div class="row">
+        <img src="https://chunandika90.github.io/ai-video-production-pipeline/02-auto-edit-engine/screenshots/broll.png" alt="Edit plan playground with a B-roll timeline" loading="lazy">
+        <div><h3>AI video production pipeline</h3><p>An AI model draws and animates the first frame; our own server edits it with ffmpeg (B-roll, zoom, captions, sound). The edit adds no cost; only the AI render is paid.</p><div class="stack">Generative video, ffmpeg, automation</div></div>
+        <div class="go"><a href="https://chunandika90.github.io/ai-video-production-pipeline/">Open the demo</a><a href="https://github.com/chunandika90/ai-video-production-pipeline">Repository</a></div>
+      </div>
+      <div class="row">
+        <img src="https://chunandika90.github.io/design-system-and-graphics/01-ui-redesign-design-system/tokens-sheet.png" alt="Design token sheet" loading="lazy">
+        <div><h3>UI redesign from a 15-problem audit</h3><p>The live media app labelled a slow render "Failed" and ticked every account before posting. The redesign and its design system fix those, with a clickable prototype.</p><div class="stack">UI audit, design system, HTML and CSS</div></div>
+        <div class="go"><a href="https://chunandika90.github.io/design-system-and-graphics/">Open the site</a><a href="https://github.com/chunandika90/design-system-and-graphics">Repository</a></div>
+      </div>
+      <div class="row">
+        <img src="https://chunandika90.github.io/presentation-decks/01-ai-agent-team/slides/slide-01.png" alt="Title slide of a deck about an AI agent team" loading="lazy">
+        <div><h3>Presentation decks</h3><p>Three decks on running software work with AI agents: roles, rules, release flow, trade-offs and cost. Present in the browser or download the PDF.</p><div class="stack">Stakeholder communication</div></div>
+        <div class="go"><a href="https://chunandika90.github.io/presentation-decks/">Open the decks</a><a href="https://github.com/chunandika90/presentation-decks">Repository</a></div>
+      </div>
+      <div class="row">
+        <img src="https://chunandika90.github.io/agentic-engineering-playbook/demo/screenshots/03-sessions-21nov.jpg" alt="Timeline of parallel Claude Code sessions in one day" loading="lazy">
+        <div><h3>How I run AI agents</h3><p>Parallel agents kept overwriting each other's work. The setup that stopped it: a lead session, written briefs, four work lanes, one request board and a decision log, on a flat $200 a month plan.</p><div class="stack">Claude Code, MCP, release management</div></div>
+        <div class="go"><a href="https://chunandika90.github.io/agentic-engineering-playbook/">Open the demo</a><a href="https://github.com/chunandika90/agentic-engineering-playbook">Repository</a></div>
+      </div>
+    </div>
+  </section>
 
-  <h2>Private work</h2>
-  <p class="sub">Code stays with the clients. Available to walk through in an interview.</p>
-  <div class="list">
-    <div class="row"><b>School back office</b><div><p>Assets, purchasing, stock approvals, finance and staff data for a school and therapy centre for children with special needs.</p><div class="tags">PHP 8.1 · MariaDB · Node.js UAT harness</div></div></div>
-    <div class="row"><b>Agency operations</b><div><p>17-step client pipeline with WhatsApp and Telegram reminders, a billing prototype with virtual account invoices, and a content planning app with a 3-agent AI pipeline.</p><div class="tags">Node.js · SQLite · PHP · Gemini · Apify</div></div></div>
-    <div class="row"><b>Document signing</b><div><p>Ordered signers, email OTP for outside signers, one final PDF with a QR verification code.</p><div class="tags">Vue 3 · Fastify · TypeScript · PostgreSQL</div></div></div>
-    <div class="row"><b>Digital gold demo</b><div><p>Paper-trading app with XP, tiers and quests, built to pitch the idea to management.</p><div class="tags">Go · Expo / React Native</div></div></div>
-  </div>
+  <section>
+    <h2>Client work with public code</h2>
+    <div class="ledger">
+      <div class="row small"><div><h3>Furniture maker ERP</h3><p>Quotations to delivery orders, multi-warehouse FIFO stock and a manufacturing module, deployed by GitHub Actions. 27 commits from July to October, including a live rollback.</p><div class="stack">PHP 8, MySQL, FPDF</div></div><div class="go"><a href="https://github.com/chunandika90/mirjov">Repository</a></div></div>
+      <div class="row small"><div><h3>Architecture studio website and CMS</h3><p>Portfolio site and a custom CMS, live at studiodinding.id.</p><div class="stack">PHP 8, MySQL, React 18</div></div><div class="go"><a href="https://github.com/chunandika90/studiodinding-id">Repository</a><a href="https://studiodinding.id">Live site</a></div></div>
+      <div class="row small"><div><h3>Gold trading back office</h3><p>Vendor quotations, purchase orders, one record per physical gold item with its cost, and sales.</p><div class="stack">PHP 8, MySQL, Chart.js</div></div><div class="go"><a href="https://github.com/chunandika90/erp_penawaran_lakuemas">Repository</a></div></div>
+      <div class="row small"><div><h3>Grocery product admin</h3><p>Full-stack technical test delivered in one evening: auth, product records, archive and restore, Docker, CI.</p><div class="stack">Nuxt 3, NestJS, PostgreSQL</div></div><div class="go"><a href="https://github.com/chunandika90/klontong_admin">Repository</a></div></div>
+    </div>
+  </section>
 
-  <h2>Career</h2>
-  <div class="tl">
-    <div><span>2026 – now</span><p>Deputy Software Development Manager, 1rstWAP International. Client projects: scope, schedule, delivery.</p></div>
-    <div><span>2022 – 2026</span><p>IT Manager, Product and Technology Lead, Lakuemas (digital gold, 500K+ downloads). Rebuilt the IT and product team in 4 months after the previous team resigned; 4 partner integrations including 2 banks.</p></div>
-    <div><span>2019 – 2022</span><p>IT Project Manager, SAP S/4HANA. Internal project lead for 6 modules across 3 retail brands, 20+ key users, on time and within scope.</p></div>
-    <div><span>2014 – 2019</span><p>Programmer to sole ERP developer at a jewelry retail group: POS, procurement, general ledger, management dashboards, POS migration to 30+ stores.</p></div>
-  </div>
+  <section>
+    <h2>Private work</h2>
+    <p class="sub">The code stays with the clients. I can walk through any of these in an interview.</p>
+    <ul class="private">
+      <li>School back office for a therapy centre for children with special needs<span>Assets, purchasing, approvals, finance and staff data. PHP 8.1, MariaDB.</span></li>
+      <li>Agency operations app and billing prototype<span>17-step client pipeline, WhatsApp and Telegram reminders, virtual account invoices. Node.js, SQLite, PHP.</span></li>
+      <li>Content planning app for a social media agency<span>Brand rules, competitor research, AI post plans, Canva autofill. Node.js, Gemini, Apify.</span></li>
+      <li>Document signing app<span>Ordered signers, email OTP for outside signers, QR-verified final PDFs. Vue 3, Fastify, PostgreSQL.</span></li>
+      <li>Digital gold demo app<span>Paper trading with XP, tiers and quests, built to pitch the idea to management. Go, React Native.</span></li>
+    </ul>
+  </section>
 
-  <h2>Tools</h2>
-  <p class="tools">PHP, JavaScript / TypeScript, Node.js, Vue / Nuxt, React / React Native, Go, MySQL / MariaDB, PostgreSQL, SQLite, SQL Server, SAP S/4HANA, Docker, GitHub Actions, cPanel and VPS hosting, Claude Code, Claude API, MCP.</p>
+  <section>
+    <h2>Career</h2>
+    <div class="career">
+      <div><span>2026 – now</span><p>Deputy Software Development Manager, 1rstWAP International. Client projects: scope, schedule, delivery.</p></div>
+      <div><span>2022 – 2026</span><p>IT Manager, Product and Technology Lead, Lakuemas (digital gold, 500K+ downloads). Rebuilt the IT and product team in 4 months after the previous team resigned; 4 partner integrations including 2 banks.</p></div>
+      <div><span>2019 – 2022</span><p>IT Project Manager, SAP S/4HANA. Internal lead for 6 modules across 3 retail brands, 20+ key users, on time and within scope.</p></div>
+      <div><span>2014 – 2019</span><p>Programmer, then sole ERP developer at a jewelry retail group: POS, procurement, general ledger, management dashboards, POS rollout to 30+ stores.</p></div>
+    </div>
+  </section>
 
-  <footer><span>Andika · Jakarta</span><span><a href="https://github.com/chunandika90">github.com/chunandika90</a> · <a href="https://www.linkedin.com/in/andika-andika-b3a785116">LinkedIn</a></span></footer>
+  <section>
+    <h2>Tools</h2>
+    <p class="tools">PHP, JavaScript and TypeScript, Node.js, Vue and Nuxt, React and React Native, Go, MySQL and MariaDB, PostgreSQL, SQLite, SQL Server, SAP S/4HANA, Docker, GitHub Actions, cPanel and VPS hosting, Claude Code, the Claude API and MCP.</p>
+  </section>
+
+  <div class="bottom"><span>Andika, Jakarta</span><span><a href="https://github.com/chunandika90">github.com/chunandika90</a><a href="https://www.linkedin.com/in/andika-andika-b3a785116">LinkedIn</a></span></div>
 </div>
 </body>
 </html>
